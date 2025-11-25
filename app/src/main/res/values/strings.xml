@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Boton Contador</string>
+    <string name="button_text">Añadir</string>
+</resources>
